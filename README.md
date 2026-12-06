@@ -18,7 +18,10 @@ I built Mortgage Mentor to answer a question the first monthly payment can’t s
 
 ## Research
 
-In my master’s thesis with Prof. Or Ordentlich, I studied how much a signal is correlated with its lattice quantization error. I proved that, under the conditions studied, this correlation becomes negligible relative to signal energy for typical high-dimensional lattices, even without adding random dither.
+**[Signal and Lattice Quantization Error are Essentially Uncorrelated for Random High-Dimensional Lattices](https://huji.primo.exlibrisgroup.com/permalink/972HUJI_INST/v9c76/alma9921822106403701)**  
+M.Sc. thesis, The Hebrew University of Jerusalem, 2026 · Advisor: Prof. Or Ordentlich
+
+I studied how strongly a signal is correlated with the error introduced by lattice quantization. I proved that, under the conditions studied, this correlation becomes negligible relative to the signal energy for typical high-dimensional lattices, even without adding random dither.
 
 ## Also built
 
