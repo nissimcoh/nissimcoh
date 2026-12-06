@@ -1,39 +1,25 @@
 # Nissim Cohen
 
-I’m a computer science M.Sc. graduate from the Hebrew University of Jerusalem, with a B.Sc. in computer science and electrical engineering. My research was in signal processing. The software I build at home tends to start with something I want to use myself.
+I have an M.Sc. in Computer Science and a B.Sc. in Computer Science and Electrical Engineering from the Hebrew University of Jerusalem. My research focused on signal quantization. Two of my recent projects started with things I wanted for myself: a Hebrew-speaking assistant I could run at home, and a way to check whether refinancing my mortgage would actually save money.
 
-Jerusalem, Israel · [LinkedIn](https://www.linkedin.com/in/nissim-cohen7)
+## Featured projects
 
-## Featured project
+### [Brain](https://github.com/nissimcoh/brain-assistant) · Personal AI agent
 
-<table>
-<tr>
-<td valign="top">
+Brain runs on my Mac and speaks Hebrew with me through my iPhone. It can search my mail, read my calendar and draft messages. When I ask it to send a WhatsApp message, I see the recipient and the exact wording before I approve it. A local model handles requests by default.
 
-### [Brain](https://github.com/nissimcoh/brain-assistant)
+**Node.js · Ollama · macOS** · [Code and screenshots](https://github.com/nissimcoh/brain-assistant)
 
-I wanted a Hebrew-speaking assistant I could use from my iPhone while the model and tools ran on my Mac. Brain searches my mail, reads my calendar and helps me act on what it finds.
+### [Mortgage Mentor](https://github.com/nissimcoh/mortgage-mentor) · Israeli mortgage simulator
 
-For example, when I ask it to send a message, it shows me the recipient and the exact text on my phone. I can check both before tapping **Approve**. It uses a local model by default, and I choose what an optional cloud model can see.
+I built Mortgage Mentor to answer a question the first monthly payment can’t settle: how much would refinancing save over the life of a loan? It reads an Israeli bank’s payoff report, reconstructs the existing mortgage month by month, and compares it with a new offer using Bank of Israel interest-rate and inflation forecasts.
 
-**Node.js · Ollama · macOS · iPhone web app**
-
-[Explore the code and screenshots →](https://github.com/nissimcoh/brain-assistant)
-
-</td>
-<td align="center" valign="middle">
-<a href="https://github.com/nissimcoh/brain-assistant/blob/main/docs/screenshots/approve.jpg"><img src="https://raw.githubusercontent.com/nissimcoh/brain-assistant/main/docs/screenshots/approve.jpg" width="158" alt="Brain showing a WhatsApp message for approval on an iPhone"></a>
-</td>
-</tr>
-</table>
-
-## More projects
-
-| Project | What you can try | Built with |
-| --- | --- | --- |
-| [Mortgage Mentor](https://github.com/nissimcoh/mortgage-mentor) | Compare an existing Israeli mortgage with a refinancing offer and see how the monthly payments change as rates and inflation move. | TypeScript, Next.js, Supabase |
-| [Rubi](https://github.com/nissimcoh/rubi-roborock) | Change the order in which a Roborock cleans rooms while it’s already running. The [simulator](https://github.com/nissimcoh/rubi-roborock#try-it-without-a-robot) lets you try this without a robot. | Python, FastAPI, SQLite |
+**TypeScript · Next.js · Supabase** · [Try the live app](https://mashkanta-mentor.vercel.app/he) · [Explore the code](https://github.com/nissimcoh/mortgage-mentor)
 
 ## Research
 
-My master’s thesis asked how much a signal is correlated with the error introduced by lattice quantization. I proved that, under the assumptions studied, this correlation becomes negligible relative to signal energy for typical high-dimensional lattices, even without adding random dither. My advisor was Prof. Or Ordentlich.
+In my master’s thesis with Prof. Or Ordentlich, I studied how much a signal is correlated with its lattice quantization error. I proved that, under the conditions studied, this correlation becomes negligible relative to signal energy for typical high-dimensional lattices, even without adding random dither.
+
+## Also built
+
+[Rubi](https://github.com/nissimcoh/rubi-roborock) · A Python and FastAPI app that lets my family change the cleaning order while our Roborock is already running. [Try it with a simulated robot](https://github.com/nissimcoh/rubi-roborock#try-it-without-a-robot).
