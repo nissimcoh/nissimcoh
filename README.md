@@ -8,7 +8,7 @@ I have an M.Sc. in Computer Science and a B.Sc. in Computer Science and Electric
 
 Brain runs on my Mac and speaks Hebrew with me through my iPhone. It can search my mail, read my calendar and draft messages. When I ask it to send a WhatsApp message, I see the recipient and the exact wording before I approve it. A local model handles requests by default.
 
-**Node.js · Ollama · macOS** · [Code and screenshots](https://github.com/nissimcoh/brain-assistant)
+**Node.js · Ollama · macOS** · [Watch the demo](https://www.youtube.com/shorts/A-kpDUjJwlY) · [Code and screenshots](https://github.com/nissimcoh/brain-assistant)
 
 ### [Mortgage Mentor](https://github.com/nissimcoh/mortgage-mentor) · Israeli mortgage simulator
 
